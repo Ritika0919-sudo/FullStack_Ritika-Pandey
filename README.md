@@ -2,40 +2,40 @@
 
 A professional, fully responsive job portal homepage built with **HTML5** and **CSS3** only (no JavaScript or frameworks).
 
-## 📋 Project Overview
+##  Project Overview
 
 JobPortal is a modern job marketplace website designed to connect job seekers with employers. This project demonstrates professional web development practices with semantic HTML and responsive design.
 
-## 📁 Files Included
+##  Files Included
 
 1. **index.html** - Main homepage with all sections
 2. **styles.css** - External CSS stylesheet with responsive design
 3. **apply.html** - Dummy application form page
 4. **README.md** - This documentation file
 
-## ✨ Features
+##  Features
 
 ### Responsive Design
-- ✅ Fully responsive for desktop, tablet, and mobile devices
-- ✅ Mobile-first approach with CSS media queries
-- ✅ Flexbox and CSS Grid layouts
-- ✅ Touch-friendly buttons and interactive elements
+- Fully responsive for desktop, tablet, and mobile devices
+- Mobile-first approach with CSS media queries
+-  Flexbox and CSS Grid layouts
+- Touch-friendly buttons and interactive elements
 
 ### Modern UI/UX
-- ✅ Card-based job listings
-- ✅ Smooth hover animations and transitions
-- ✅ Professional color scheme (Blue & Green)
-- ✅ Google Fonts integration (Poppins & Inter)
-- ✅ Modern spacing and typography
+- Card-based job listings
+-  Smooth hover animations and transitions
+-  Professional color scheme (Blue & Green)
+-  Google Fonts integration (Poppins & Inter)
+-  Modern spacing and typography
 
 ### Accessibility
-- ✅ Semantic HTML5 structure
-- ✅ ARIA labels for form inputs
-- ✅ Keyboard navigation support
-- ✅ High contrast text for readability
-- ✅ Focus states for interactive elements
+-  Semantic HTML5 structure
+-  ARIA labels for form inputs
+-  Keyboard navigation support
+-  High contrast text for readability
+-  Focus states for interactive elements
 
-## 🎨 Homepage Sections
+##  Homepage Sections
 
 ### 1. Header & Navigation
 - Logo with gradient effect
@@ -82,7 +82,7 @@ JobPortal is a modern job marketplace website designed to connect job seekers wi
 - Social media links
 - Copyright and legal links
 
-## 🎨 Color Scheme
+##  Color Scheme
 
 ```
 Primary Colors:
@@ -96,14 +96,14 @@ Neutral Colors:
 - Light Background: #F9FAFB
 ```
 
-## 📱 Responsive Breakpoints
+##  Responsive Breakpoints
 
 - **Desktop**: 1200px and above
 - **Tablet**: 768px - 1024px
 - **Mobile**: Below 768px
 - **Small Mobile**: Below 480px
 
-## 🚀 How to Use
+##  How to Use
 
 1. Open `index.html` in any modern web browser
 2. The page is fully responsive - resize your browser to test mobile view
@@ -140,22 +140,7 @@ Adjust spacing variables in CSS:
 --spacing-lg: 2rem;
 ```
 
-## 📦 Deployment
-
-This project requires no build process. Simply:
-1. Upload `index.html`, `styles.css`, and `apply.html` to your web server
-2. Ensure all files are in the same directory
-3. Open `index.html` in your browser
-
-## 🌐 Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
-
-## ✅ Best Practices Implemented
+##  Best Practices Implemented
 
 - **Semantic HTML**: Proper use of `<header>`, `<nav>`, `<section>`, `<article>`, `<footer>`
 - **Responsive Design**: Mobile-first CSS with media queries
@@ -166,7 +151,7 @@ This project requires no build process. Simply:
 - **Animations**: Smooth transitions and hover effects
 - **Typography**: Professional font pairing with proper hierarchy
 
-## 📝 Notes
+##  Notes
 
 - All "Apply Now" buttons link to `apply.html`
 - Navigation links are functional for smooth scrolling
@@ -174,7 +159,7 @@ This project requires no build process. Simply:
 - Images are not used - only CSS styling for visual appeal
 - Print styles included for printing job listings
 
-## 👨‍💻 Code Quality
+##  Code Quality
 
 - **W3C HTML5 Valid** - Passes semantic HTML validation
 - **CSS3 Compatible** - Uses modern CSS features with fallbacks
